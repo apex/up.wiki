@@ -12,6 +12,7 @@ By managed I mean the maintenance and hosting is provided, however you typically
 - [AWS RDS](https://aws.amazon.com/rds/) – Managed MySQL and Postgres
 - [AWS ElastiCache](https://aws.amazon.com/elasticache/) – Redis & Memcached
 - [Compose](https://www.compose.com/) – Myriad of managed databases (MongoDB, Redis, Postgres, etc)
+- [Google Cloud SQL](https://cloud.google.com/sql/) – Fully-Managed PostgreSQL & MySQL
 - [InfluxDB](https://www.influxdata.com/) – Timeseries database for low latency analytics
 - [Elastic Cloud](https://www.elastic.co/cloud) – Elasticsearch provided by its creators
 

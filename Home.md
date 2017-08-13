@@ -22,6 +22,7 @@ By serverless I mean the database is elastic and scales on-demand with your work
 - [AWS Aurora](https://aws.amazon.com/rds/aurora/) – Large scale MySQL & Postgres
 - [AWS DynamoDB](https://aws.amazon.com/dynamodb/) – Document database with auto-scaling (though there is a delay)
 - [Azure Cosmos](https://azure.microsoft.com/en-ca/services/cosmos-db/) – Multi-model globally distributed  (document, mongo protocol, graph)
+- [Firebase Realtime Database](https://firebase.google.com/products/database/) – Realtime NoSQL database
 - [Google BigQuery](https://cloud.google.com/bigquery) – Serverless analytics for massive scale and low cost
 - [Google Cloud Datastore](https://cloud.google.com/datastore/) – Highly Scalable NoSQL Database
 - [Graph.cool](https://www.graph.cool/) – Serverless GraphQL as a service

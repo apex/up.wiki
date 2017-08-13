@@ -26,6 +26,10 @@ By serverless I mean the database is elastic and scales on-demand with your work
 - [Graph.cool](https://www.graph.cool/) – Serverless GraphQL as a service
 - [FaunaDB](https://fauna.com/) – Globally distributed
 
+## Queues & Pub/Sub
+
+TODO: kinesis / sqs / sns / iron.io / pubnub et al
+
 ## Articles
 
 Articles related to Up.

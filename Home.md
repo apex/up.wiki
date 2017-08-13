@@ -26,6 +26,7 @@ By serverless I mean the database is elastic and scales on-demand with your work
 - [Firebase Realtime Database](https://firebase.google.com/products/database/) – Realtime NoSQL database
 - [Google BigQuery](https://cloud.google.com/bigquery) – Serverless analytics for massive scale and low cost
 - [Google Cloud Datastore](https://cloud.google.com/datastore/) – Highly Scalable NoSQL Database
+- [Google Cloud Spanner](https://cloud.google.com/spanner/) – Horizontally scalable, strongly consistent, relational database
 - [Graph.cool](https://www.graph.cool/) – Serverless GraphQL as a service
 - [FaunaDB](https://fauna.com/) – Globally distributed
 

@@ -17,7 +17,7 @@ By managed I mean the maintenance and hosting is provided, however you typically
 
 ### Serverless
 
-By serverless I mean the database is elastic and scales on-demand with your workload, and typically require no tuning of any kind.
+By serverless I mean the database is elastic and scales on-demand with your workload, and typically requires no tuning of any kind.
 
 - [AWS Aurora](https://aws.amazon.com/rds/aurora/) – Large scale MySQL & Postgres
 - [AWS DynamoDB](https://aws.amazon.com/dynamodb/) – Document database with auto-scaling (though there is a delay)

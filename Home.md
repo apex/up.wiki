@@ -10,6 +10,7 @@ By managed I mean the maintenance and hosting is provided, however you typically
 
 - [AWS Elasticsearch](https://aws.amazon.com/elasticsearch-service/) – Managed analytics and full-text search
 - [AWS RDS](https://aws.amazon.com/rds/) – Managed MySQL and Postgres
+- [AWS ElastiCache](https://aws.amazon.com/elasticache/) – Redis & Memcached
 - [Compose](https://www.compose.com/) – Myriad of managed databases (MongoDB, Redis, Postgres, etc)
 - [InfluxDB](https://www.influxdata.com/) – Timeseries database for low latency analytics
 - [Elastic Cloud](https://www.elastic.co/cloud) – Elasticsearch provided by the authors
@@ -20,7 +21,6 @@ By serverless I mean the database is elastic and scales on-demand with your work
 
 - [AWS Aurora](https://aws.amazon.com/rds/aurora/) – Large scale & elastic MySQL & Postgres
 - [AWS DynamoDB](https://aws.amazon.com/dynamodb/) – Document database with auto-scaling (though there is a delay)
-- [AWS ElastiCache](https://aws.amazon.com/elasticache/) – Redis & Memcached
 - [Azure Cosmos](https://azure.microsoft.com/en-ca/services/cosmos-db/) – Multi-model globally distributed  (document, mongo protocol, graph)
 - [Google BigQuery](https://cloud.google.com/bigquery) – Serverless analytics for massive scale and low cost
 - [Graph.cool](https://www.graph.cool/) – Serverless GraphQL as a service

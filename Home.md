@@ -39,3 +39,9 @@ TODO: kinesis / sqs / sns / iron.io / pubnub et al
 Articles related to Up.
 
 - [Up](https://medium.com/@tjholowaychuk/up-b3db1ca930ee) – Introduction blog post covering the initial featureset
+
+## Videos
+
+Videos & talks given about Up.
+
+- [Introduction to Up](https://engineers.sg/video/apex-gosg--1938) from [Kai Hendry](https://mobile.twitter.com/kaihendry)

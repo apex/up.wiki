@@ -38,7 +38,8 @@ TODO: kinesis / sqs / sns / iron.io / pubnub et al
 
 Articles related to Up.
 
-- [Up](https://medium.com/@tjholowaychuk/up-b3db1ca930ee) – Introduction blog post covering the initial featureset
+- [Up v0.1.0](https://medium.com/@tjholowaychuk/up-b3db1ca930ee) – Introduction blog post covering the initial featureset
+- [Up v0.2.0](https://medium.com/@tjholowaychuk/up-0-2-0-stack-updates-cost-metrics-deploy-size-and-more-9826fce1a89f) –  Stack updates, cost metrics, deploy size, and more
 
 ## Videos
 

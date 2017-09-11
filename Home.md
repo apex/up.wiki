@@ -34,12 +34,18 @@ By serverless I mean the database is elastic and scales on-demand with your work
 
 TODO: kinesis / sqs / sns / iron.io / pubnub et al
 
-## Articles
+## Release articles
 
-Articles related to Up.
+Articles related to Up's releases:
 
 - [Up v0.1.0](https://medium.com/@tjholowaychuk/up-b3db1ca930ee) – Introduction blog post covering the initial featureset
 - [Up v0.2.0](https://medium.com/@tjholowaychuk/up-0-2-0-stack-updates-cost-metrics-deploy-size-and-more-9826fce1a89f) –  Stack updates, cost metrics, deploy size, and more
+
+## Articles
+
+Articles from community members.
+
+- [Creating Slack commands with Golang](https://t.co/SZT4Hn3EBz?amp=1)
 
 ## Videos
 

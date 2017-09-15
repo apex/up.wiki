@@ -55,7 +55,7 @@ Videos & talks given about Up.
 
 ## Applications
 
-Open source applications using Up:
+Open source applications using Up. You may also want to add the "up" topic to your repo.
 
 - [GitHub Polls](https://github.com/apex/gh-polls) – SVG GitHub user polls service
 

@@ -1,4 +1,4 @@
-Welcome to the up wiki!
+Welcome!
 
 ## Databases
 

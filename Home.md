@@ -63,4 +63,4 @@ Open source applications using Up:
 
 Does your company use Up? Feel free to add it here.
 
-- [Apex Software](https://apex.sh/) – powers web apps and APIs using Up
+- [Apex Software](https://apex.sh/) – SaaS web apps and apis are powered by Up

@@ -52,3 +52,15 @@ Articles from community members.
 Videos & talks given about Up.
 
 - [Introduction to Up](https://engineers.sg/video/apex-gosg--1938) from [Kai Hendry](https://mobile.twitter.com/kaihendry)
+
+## Applications
+
+Open source applications using Up:
+
+- [GitHub Polls](https://github.com/apex/gh-polls) – SVG GitHub user polls service
+
+## Companies
+
+Does your company use Up? Feel free to add it here.
+
+- [Apex Software](https://apex.sh/) – powers web apps and APIs using Up

@@ -22,6 +22,7 @@ Videos & talks given about Up.
 Open source applications using Up.
 
 - [GitHub Polls](https://github.com/apex/gh-polls) – SVG GitHub user polls service
+- [Palettes](https://github.com/SpencerCDixon/palettes) - Discover what colors websites are using
 
 ## Companies
 

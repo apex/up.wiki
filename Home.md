@@ -1,5 +1,34 @@
 Welcome!
 
+## Articles
+
+Releases:
+
+- [Up v0.1.0](https://medium.com/@tjholowaychuk/up-b3db1ca930ee) – Introduction blog post covering the initial featureset
+- [Up v0.2.0](https://medium.com/@tjholowaychuk/up-0-2-0-stack-updates-cost-metrics-deploy-size-and-more-9826fce1a89f) –  Stack updates, cost metrics, deploy size, and more
+
+Miscellaneous:
+
+- [Creating Slack commands with Golang](https://t.co/SZT4Hn3EBz?amp=1)
+
+## Videos
+
+Videos & talks given about Up.
+
+- [Introduction to Up](https://engineers.sg/video/apex-gosg--1938) from [Kai Hendry](https://mobile.twitter.com/kaihendry)
+
+## Applications
+
+Open source applications using Up.
+
+- [GitHub Polls](https://github.com/apex/gh-polls) – SVG GitHub user polls service
+
+## Companies
+
+Does your company use Up? Feel free to add it here.
+
+- [Apex Software](https://apex.sh/) – SaaS web apps and apis are powered by Up
+
 ## Databases
 
 Databases that may be useful for your applications.
@@ -29,38 +58,3 @@ By serverless I mean the database is elastic and scales on-demand with your work
 - [Google Cloud Spanner](https://cloud.google.com/spanner/) – Horizontally scalable, strongly consistent, relational database
 - [Graph.cool](https://www.graph.cool/) – Serverless GraphQL as a service
 - [FaunaDB](https://fauna.com/) – Globally distributed
-
-## Queues & Pub/Sub
-
-TODO: kinesis / sqs / sns / iron.io / pubnub et al
-
-## Release articles
-
-Articles related to Up's releases:
-
-- [Up v0.1.0](https://medium.com/@tjholowaychuk/up-b3db1ca930ee) – Introduction blog post covering the initial featureset
-- [Up v0.2.0](https://medium.com/@tjholowaychuk/up-0-2-0-stack-updates-cost-metrics-deploy-size-and-more-9826fce1a89f) –  Stack updates, cost metrics, deploy size, and more
-
-## Articles
-
-Articles from community members.
-
-- [Creating Slack commands with Golang](https://t.co/SZT4Hn3EBz?amp=1)
-
-## Videos
-
-Videos & talks given about Up.
-
-- [Introduction to Up](https://engineers.sg/video/apex-gosg--1938) from [Kai Hendry](https://mobile.twitter.com/kaihendry)
-
-## Applications
-
-Open source applications using Up. You may also want to add the "up" topic to your repo.
-
-- [GitHub Polls](https://github.com/apex/gh-polls) – SVG GitHub user polls service
-
-## Companies
-
-Does your company use Up? Feel free to add it here.
-
-- [Apex Software](https://apex.sh/) – SaaS web apps and apis are powered by Up

@@ -23,7 +23,6 @@ Open source applications using Up.
 
 - [GitHub Polls](https://github.com/apex/gh-polls) – SVG GitHub user polls service
 - [Palettes](https://github.com/SpencerCDixon/palettes) - Discover what colors websites are using
-- [License](https://github.com/apex/license) – License key micro service
 
 ## Companies
 

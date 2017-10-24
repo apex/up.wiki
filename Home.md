@@ -16,7 +16,7 @@ Miscellaneous:
 
 Videos & talks given about Up.
 
-- [Introduction to Up](https://engineers.sg/video/apex-gosg--1938) – Introduction to Up from [Kai Hendry](https://mobile.twitter.com/kaihendry)
+- [Introduction to Up](https://engineers.sg/video/apex-gosg--1938) – From [Kai Hendry](https://mobile.twitter.com/kaihendry)
 
 ## Applications
 

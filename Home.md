@@ -6,6 +6,7 @@ Releases:
 
 - [Up v0.1.0](https://medium.com/@tjholowaychuk/up-b3db1ca930ee) – Introduction blog post covering the initial featureset
 - [Up v0.2.0](https://medium.com/@tjholowaychuk/up-0-2-0-stack-updates-cost-metrics-deploy-size-and-more-9826fce1a89f) –  Stack updates, cost metrics, deploy size, and more
+- [Up v0.3.0](https://medium.com/p/up-0-3-0-custom-domains-logging-stability-improvements-and-more-6f9d3f7925f7) – Custom domains, logging & stability improvements and more.
 
 Miscellaneous:
 

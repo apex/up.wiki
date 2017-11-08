@@ -25,12 +25,6 @@ Open source applications using Up.
 - [GitHub Polls](https://github.com/apex/gh-polls) – SVG GitHub user polls service
 - [Palettes](https://github.com/SpencerCDixon/palettes) - Discover what colors websites are using
 
-## Companies
-
-Does your company use Up? Feel free to add it here.
-
-- [Apex Software](https://apex.sh/) – SaaS web apps and apis are powered by Up
-
 ## Databases
 
 Databases that may be useful for your applications.

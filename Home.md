@@ -24,6 +24,7 @@ Open source applications using Up.
 
 - [GitHub Polls](https://github.com/apex/gh-polls) – SVG GitHub user polls service
 - [Palettes](https://github.com/SpencerCDixon/palettes) - Discover what colors websites are using
+- [Readme App](https://readmeapp.stream/)|[src](https://github.com/benhowdle89/readmeapp-api) - Readme is a purposefully feature-lite Twitter reader.
 
 ## Databases
 

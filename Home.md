@@ -28,7 +28,7 @@ Open source applications using Up.
 
 ## Databases
 
-Databases that are offered as managed clusters or entirely serverless.
+Databases which are offered as managed clusters or entirely serverless.
 
 ### Managed
 

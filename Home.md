@@ -56,3 +56,9 @@ By serverless I mean the database is elastic and scales on-demand with your work
 - [Google Cloud Spanner](https://cloud.google.com/spanner/) – Horizontally scalable, strongly consistent, relational database
 - [Graph.cool](https://www.graph.cool/) – Serverless GraphQL as a service
 - [FaunaDB](https://fauna.com/) – Globally distributed
+
+## Tools
+
+Tools which you may find useful when working with Up.
+
+- [node-prune](https://github.com/tj/node-prune) – Node.js node_modules file pruning utility 

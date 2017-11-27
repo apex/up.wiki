@@ -62,4 +62,4 @@ By serverless I mean the database is elastic and scales on-demand with your work
 Tools which you may find useful when working with Up.
 
 - [node-prune](https://github.com/tj/node-prune) – Node.js node_modules file pruning utility 
-- [Serverless Calculator](http://serverlesscalc.com/) – Calculator for pricing Serverless usage
+- [Serverless Calculator](http://serverlesscalc.com/) – Calculator for serverless cost analysis

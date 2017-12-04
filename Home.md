@@ -11,6 +11,7 @@ Releases:
 Miscellaneous:
 
 - [Creating Slack commands with Golang](https://t.co/SZT4Hn3EBz?amp=1)
+- [Deploy infinitely scalable applications to AWS in minutes with Up & Semaphore CI](https://medium.com/@tjholowaychuk/deploy-infinitely-scalable-applications-in-minutes-with-up-semaphore-ci-c2a60f821207)
 
 ## Videos
 

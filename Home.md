@@ -65,3 +65,4 @@ Tools which you may find useful when working with Up.
 
 - [node-prune](https://github.com/tj/node-prune) – Node.js node_modules file pruning utility 
 - [Serverless Calculator](http://serverlesscalc.com/) – Calculator for serverless cost analysis
+- [Direnv](http://direnv.net) – Automated project-specific environment variables 

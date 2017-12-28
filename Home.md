@@ -35,7 +35,7 @@ Databases which are offered as managed clusters or entirely serverless.
 
 ### Managed
 
-By managed I mean the maintenance and hosting is provided, however you typically tune and choose the size of the database cluster, so manual intervention may be required.
+Hosted & managed databases usually require that you scale the cluster manually, and in some cases tune for performance or stability, thus manual intervention may be required.
 
 - [AWS Elasticsearch](https://aws.amazon.com/elasticsearch-service/) – Managed analytics and full-text search
 - [AWS RDS](https://aws.amazon.com/rds/) – Managed MySQL and Postgres
@@ -47,7 +47,7 @@ By managed I mean the maintenance and hosting is provided, however you typically
 
 ### Serverless
 
-By serverless I mean the database is elastic and scales on-demand with your workload, and typically requires no tuning of any kind.
+A "serverless" database is elastic and scales on-demand with your workload, and typically require no tuning of any kind. 
 
 - [AWS Aurora](https://aws.amazon.com/rds/aurora/) – Large scale MySQL & Postgres
 - [AWS DynamoDB](https://aws.amazon.com/dynamodb/) – Document database with auto-scaling (though there is a delay)

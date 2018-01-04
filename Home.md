@@ -18,8 +18,8 @@ Miscellaneous:
 
 Videos & talks given about Up.
 
-- [Introduction](https://engineers.sg/video/apex-gosg--1938) by [Kai Hendry](https://mobile.twitter.com/kaihendry)
-- [Introduction](https://www.youtube.com/watch?v=ME9Q_UIo6L0) by [TJ Holowaychuk](https://twitter.com/tjholowaychuk)
+- [Introduction](https://www.youtube.com/watch?v=ME9Q_UIo6L0) by [TJ Holowaychuk](https://twitter.com/tjholowaychuk) (9 minutes)
+- [Introduction](https://engineers.sg/video/apex-gosg--1938) by [Kai Hendry](https://mobile.twitter.com/kaihendry) (30 minutes)
 
 ## Applications
 

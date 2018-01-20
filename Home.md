@@ -23,8 +23,9 @@ Videos & talks given about Up.
 
 ## Applications
 
-Open source applications using Up.
+Some applications using Up.
 
+- [Apex Ping](https://apex.sh/ping/) – Uptime & performance monitoring
 - [GitHub Polls](https://gh-polls.com) ([src](https://github.com/apex/gh-polls)) – SVG GitHub user polls service
 - [Palettes](https://github.com/SpencerCDixon/palettes) - Discover what colors websites are using
 - [Readme App](https://readmeapp.stream/) ([src](https://github.com/benhowdle89/readmeapp-api)) - Readme is a purposefully feature-lite Twitter reader.

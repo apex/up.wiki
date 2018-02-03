@@ -30,6 +30,7 @@ Some applications using Up.
 - [Palettes](https://github.com/SpencerCDixon/palettes) - Discover what colors websites are using
 - [Readme App](https://readmeapp.stream/) ([src](https://github.com/benhowdle89/readmeapp-api)) - Readme is a purposefully feature-lite Twitter reader.
 - [Bins](https://github.com/tj/bins) – Golang programs cross-compiled on-demand
+- [GUI](https://github.com/apex/gui) — GitHub readme UI components
 
 ## Databases
 

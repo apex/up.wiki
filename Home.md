@@ -21,7 +21,7 @@ Videos & talks given about Up.
 
 - [Introduction](https://www.youtube.com/watch?v=ME9Q_UIo6L0) by [TJ Holowaychuk](https://twitter.com/tjholowaychuk) (9 minutes)
 - [Introduction](https://engineers.sg/video/apex-gosg--1938) by [Kai Hendry](https://mobile.twitter.com/kaihendry) (30 minutes)
-- [Deploying a Serverless GraphQL API](https://www.youtube.com/watch?v=aNbxH9KQqiA&feature=youtu.be)
+- [Deploying a Serverless GraphQL API](https://www.youtube.com/watch?v=aNbxH9KQqiA&feature=youtu.be) by [Sashko Stubailo](https://twitter.com/stubailo)
 
 ## Applications
 

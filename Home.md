@@ -30,10 +30,11 @@ Some applications using Up.
 
 - [Apex Ping](https://apex.sh/ping/) – Uptime & performance monitoring
 - [GitHub Polls](https://gh-polls.com) ([src](https://github.com/apex/gh-polls)) – SVG GitHub user polls service
-- [Palettes](https://github.com/SpencerCDixon/palettes) - Discover what colors websites are using
-- [Readme App](https://readmeapp.stream/) ([src](https://github.com/benhowdle89/readmeapp-api)) - Readme is a purposefully feature-lite Twitter reader.
+- [Palettes](https://github.com/SpencerCDixon/palettes) – Discover what colors websites are using
+- [Readme App](https://readmeapp.stream/) ([src](https://github.com/benhowdle89/readmeapp-api)) – Readme is a purposefully feature-lite Twitter reader.
 - [Bins](https://github.com/tj/bins) – Golang programs cross-compiled on-demand
 - [GUI](https://github.com/apex/gui) — GitHub readme UI components
+- [Eclectica](https://eclectica.sh) — ([src](https://github.com/markelog/ec-site)) Version manager for any language
 
 ## Databases
 

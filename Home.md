@@ -35,6 +35,7 @@ Some applications using Up.
 - [Bins](https://github.com/tj/bins) – Golang programs cross-compiled on-demand
 - [GUI](https://github.com/apex/gui) — GitHub readme UI components
 - [Eclectica](https://eclectica.sh) — ([src](https://github.com/markelog/ec-site)) Version manager for any language
+- [Saldo TUC](https://github.com/nerdify/tuc) - Check the balance of TUC cards
 
 ## Databases
 
@@ -51,7 +52,6 @@ Hosted & managed databases usually require that you scale the cluster manually, 
 - [Google Cloud SQL](https://cloud.google.com/sql/) – Fully-Managed PostgreSQL & MySQL
 - [InfluxDB](https://www.influxdata.com/) – Timeseries database for low latency analytics
 - [Elastic Cloud](https://www.elastic.co/cloud) – Elasticsearch provided by its creators
-- [Saldo TUC](https://github.com/nerdify/tuc) - Check the balance of TUC cards
 
 ### Serverless
 

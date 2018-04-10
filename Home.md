@@ -51,6 +51,7 @@ Hosted & managed databases usually require that you scale the cluster manually, 
 - [Google Cloud SQL](https://cloud.google.com/sql/) – Fully-Managed PostgreSQL & MySQL
 - [InfluxDB](https://www.influxdata.com/) – Timeseries database for low latency analytics
 - [Elastic Cloud](https://www.elastic.co/cloud) – Elasticsearch provided by its creators
+- [Saldo TUC](https://github.com/nerdify/tuc) - Check the balance of TUC cards
 
 ### Serverless
 

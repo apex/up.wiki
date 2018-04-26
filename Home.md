@@ -20,7 +20,9 @@ Miscellaneous:
 
 Videos & talks given about Up.
 
-- [Introduction](https://www.youtube.com/watch?v=ME9Q_UIo6L0) by [TJ Holowaychuk](https://twitter.com/tjholowaychuk) (9 minutes)
+- [From Development to Production](https://www.youtube.com/watch?v=RfpY3phBEAY) by [TJ Holowaychuk](https://twitter.com/tjholowaychuk) (15 minutes)
+- [Rollbacks](https://www.youtube.com/watch?v=WghdADlkb1o) by [TJ Holowaychuk](https://twitter.com/tjholowaychuk) (3 minutes)
+- [Environment Variables](https://www.youtube.com/watch?v=Uq410LrpaT8) by [TJ Holowaychuk](https://twitter.com/tjholowaychuk) (8 minutes)
 - [Introduction](https://engineers.sg/video/apex-gosg--1938) by [Kai Hendry](https://mobile.twitter.com/kaihendry) (30 minutes)
 - [Deploying a Serverless GraphQL API](https://www.youtube.com/watch?v=aNbxH9KQqiA&feature=youtu.be) by [Sashko Stubailo](https://twitter.com/stubailo)
 

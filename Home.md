@@ -38,6 +38,7 @@ Some applications using Up.
 - [GUI](https://github.com/apex/gui) — GitHub readme UI components
 - [Eclectica](https://eclectica.sh) — ([src](https://github.com/markelog/ec-site)) Version manager for any language
 - [Saldo TUC](https://github.com/nerdify/tuc) - Check the balance of TUC cards
+- [Bright](https://www.thinkbright.mx/) YC startup: Residential solar for the developing world
 
 ## Databases
 

@@ -70,7 +70,7 @@ A "serverless" database is elastic and scales on-demand with your workload, and 
 - [Google Cloud Datastore](https://cloud.google.com/datastore/) – Highly Scalable NoSQL Database
 - [Google Cloud Spanner](https://cloud.google.com/spanner/) – Horizontally scalable, strongly consistent, relational database
 - [Graph.cool](https://www.graph.cool/) – Serverless GraphQL as a service
-- [FaunaDB](https://fauna.com/) – Globally distributed
+- [FaunaDB](https://fauna.com/) – Globally distributed relational NoSQL with ACID transactions
 
 ## Tools
 

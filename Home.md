@@ -62,6 +62,7 @@ Hosted & managed databases usually require that you scale the cluster manually, 
 A "serverless" database is elastic and scales on-demand with your workload, and typically require no tuning of any kind. 
 
 - [AWS Aurora](https://aws.amazon.com/rds/aurora/) – Large scale MySQL & Postgres
+- [AWS DocumentDB](https://aws.amazon.com/documentdb/) - MongoDB Compatible, Fully managed document database service
 - [AWS DynamoDB](https://aws.amazon.com/dynamodb/) – Document database with auto-scaling (though there is a delay)
 - [Azure Cosmos](https://azure.microsoft.com/en-ca/services/cosmos-db/) – Multi-model globally distributed  (document, mongo protocol, graph)
 - [Firebase Cloud Firestore](https://firebase.googleblog.com/2017/10/introducing-cloud-firestore.html) – Replicated document store

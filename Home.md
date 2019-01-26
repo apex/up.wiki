@@ -40,6 +40,7 @@ Some applications using Up.
 - [Eclectica](https://eclectica.sh) — ([src](https://github.com/markelog/ec-site)) Version manager for any language
 - [Saldo TUC](https://saldotuc.com/) - ([src](https://github.com/nerdify/tuc)) Check the balance of TUC cards
 - [Bright](https://www.thinkbright.mx/) YC startup: Residential solar for the developing world
+- [CloudQuery](https://github.com/cloudfetch/cloudquery) - Turn any website to serverless API
 
 ## Databases
 

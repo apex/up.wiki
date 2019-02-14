@@ -53,6 +53,7 @@ Hosted & managed databases usually require that you scale the cluster manually, 
 - [AWS Elasticsearch](https://aws.amazon.com/elasticsearch-service/) – Managed analytics and full-text search
 - [AWS RDS](https://aws.amazon.com/rds/) – Managed MySQL and Postgres
 - [AWS ElastiCache](https://aws.amazon.com/elasticache/) – Redis & Memcached
+- [Digital Ocean Postgres](https://www.digitalocean.com/products/managed-databases/) — Managed Postgres
 - [Compose](https://www.compose.com/) – Myriad of managed databases (MongoDB, Redis, Postgres, etc)
 - [Google Cloud SQL](https://cloud.google.com/sql/) – Fully-Managed PostgreSQL & MySQL
 - [InfluxDB](https://www.influxdata.com/) – Timeseries database for low latency analytics

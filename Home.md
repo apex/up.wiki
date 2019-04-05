@@ -4,13 +4,13 @@ Welcome!
 
 Releases:
 
-- [Up v0.1.0](https://medium.com/@tjholowaychuk/up-b3db1ca930ee) – Introduction blog post covering the initial featureset
-- [Up v0.2.0](https://medium.com/@tjholowaychuk/up-0-2-0-stack-updates-cost-metrics-deploy-size-and-more-9826fce1a89f) –  Stack updates, cost metrics, deploy size, and more
-- [Up v0.3.0](https://medium.com/p/up-0-3-0-custom-domains-logging-stability-improvements-and-more-6f9d3f7925f7) – Custom domains, logging & stability improvements and more.
-- [Up v0.4.0](https://medium.com/@tjholowaychuk/up-0-4-0-alerting-encrypted-environment-variables-and-30-quicker-a81c012455bd) – Alerting, Encrypted Environment Variables, and 30% Quicker
-- [Up v0.5.0](https://medium.com/@tjholowaychuk/up-0-5-0-custom-stages-and-instant-rollbacks-f66f8a5d6dbb) – Custom stages and instant rollbacks
+- [Up v0.1.0](https://medium.com/@tjholowaychuk/up-b3db1ca930ee) — Introduction blog post covering the initial featureset
+- [Up v0.2.0](https://medium.com/@tjholowaychuk/up-0-2-0-stack-updates-cost-metrics-deploy-size-and-more-9826fce1a89f) — Stack updates, cost metrics, deploy size, and more
+- [Up v0.3.0](https://medium.com/p/up-0-3-0-custom-domains-logging-stability-improvements-and-more-6f9d3f7925f7) — Custom domains, logging & stability improvements and more.
+- [Up v0.4.0](https://medium.com/@tjholowaychuk/up-0-4-0-alerting-encrypted-environment-variables-and-30-quicker-a81c012455bd) — Alerting, Encrypted Environment Variables, and 30% Quicker
+- [Up v0.5.0](https://medium.com/@tjholowaychuk/up-0-5-0-custom-stages-and-instant-rollbacks-f66f8a5d6dbb) — Custom stages and instant rollbacks
 - [Up v0.6.0](https://medium.com/@tjholowaychuk/up-0-6-0-iam-policies-git-versioning-development-improvements-and-more-2975a0e3f89d) — IAM policies, Git Versioning, Deployment History, and more
-- [Up v1.2.0](https://medium.com/@tjholowaychuk/global-serverless-apps-with-aws-lambda-api-gateway-4642ef1f221d)— Global serverless apps with regional endpoints
+- [Up v1.2.0](https://medium.com/@tjholowaychuk/global-serverless-apps-with-aws-lambda-api-gateway-4642ef1f221d) — Global serverless apps with regional endpoints
 
 Miscellaneous:
 

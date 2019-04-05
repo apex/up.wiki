@@ -10,6 +10,7 @@ Releases:
 - [Up v0.4.0](https://medium.com/@tjholowaychuk/up-0-4-0-alerting-encrypted-environment-variables-and-30-quicker-a81c012455bd) – Alerting, Encrypted Environment Variables, and 30% Quicker
 - [Up v0.5.0](https://medium.com/@tjholowaychuk/up-0-5-0-custom-stages-and-instant-rollbacks-f66f8a5d6dbb) – Custom stages and instant rollbacks
 - [Up v0.6.0](https://medium.com/@tjholowaychuk/up-0-6-0-iam-policies-git-versioning-development-improvements-and-more-2975a0e3f89d) — IAM policies, Git Versioning, Deployment History, and more
+- [Up v1.2.0](https://medium.com/@tjholowaychuk/global-serverless-apps-with-aws-lambda-api-gateway-4642ef1f221d)— Global serverless apps with regional endpoints
 
 Miscellaneous:
 
